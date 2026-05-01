@@ -13,7 +13,7 @@ return new class extends Migration
     {
         Schema::create('trucks', function (Blueprint $table) {
             $table->id();
-            $table->foreignId('user_id')->constrained(); // Ye user aur truck ko jorta hai
+            $table->foreignId('user_id')->constrained(); 
             $table->string('truck_name');
             $table->string('number_plate');
             $table->date('purchase_date');

@@ -2,6 +2,7 @@
 
 use Illuminate\Support\Facades\Route;
 
-use App\Http\Controllers\UserController;
+use App\Http\Controllers\ServiceController;
 
-Route::get('/user', [UserController::class, 'index']);
+
+Route::get('/service_form', [ServiceController::class, 'form'])->name('service.request');
